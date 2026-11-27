@@ -1,0 +1,11 @@
+URGENT SUBMISSION CHECKLIST
+1. Install Python 3.9+.
+2. Open this folder in VS Code / terminal.
+3. Run: pip install -r requirements.txt
+4. Run: streamlit run app.py
+5. Open the local URL shown by Streamlit.
+6. Test each tab and take your own screenshots into screenshots/.
+7. Fill student details in the report and export/retain the PDF.
+8. Create a GitHub repository named Digital-Logic-Design-Studio and upload this folder.
+9. Submit GitHub URL + PDF on ZOSIMA.
+IMPORTANT: This is a software simulation; do not claim physical hardware testing.
