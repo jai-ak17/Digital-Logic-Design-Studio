@@ -43,3 +43,5 @@ This is a software-based educational simulator. The flip-flop and counter are co
 Student Name: ____________________
 Course: Digital Logic Design
 Institution: ____________________
+# Digital-Logic-Design-Studio
+Digital logic design capstone project
