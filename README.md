@@ -40,8 +40,8 @@ python -m unittest discover -s tests -v
 This is a software-based educational simulator. The flip-flop and counter are conceptual clock-step models; timing delays, propagation delay, metastability, electrical characteristics and physical hardware are not modelled. The traffic-light FSM is a classroom demonstration and must not be used to control real road infrastructure.
 
 ## Author
-Student Name: ____________________
+Student Name: Jai Maheshwari
 Course: Digital Logic Design
-Institution: ____________________
+Institution: K.R. Manglam University
 # Digital-Logic-Design-Studio
 Digital logic design capstone project
